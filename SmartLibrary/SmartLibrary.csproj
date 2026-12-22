@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6F7E91B6-778A-4AA8-BADB-2A9D0FC9C847}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SmartLibrary</RootNamespace>
+    <AssemblyName>SmartLibrary</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DatabaseManager.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="Models\Student.cs" />
+    <Compile Include="Models\Librarian.cs" />
+    <Compile Include="Models\LibraryOwner.cs" />
+    <Compile Include="Models\Book.cs" />
+    <Compile Include="Models\QRBarcode.cs" />
+    <Compile Include="Models\Loan.cs" />
+    <Compile Include="Models\Reservation.cs" />
+    <Compile Include="Models\Fine.cs" />
+    <Compile Include="Models\Membership.cs" />
+    <Compile Include="Models\Resource.cs" />
+    <Compile Include="Models\Booking.cs" />
+    <Compile Include="Models\Notification.cs" />
+    <Compile Include="Models\LibraryPolicy.cs" />
+    <Compile Include="Models\Report.cs" />
+    <Compile Include="Models\OperationResult.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="LogIn_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="LogIn_Page.Designer.cs"><DependentUpon>LogIn_Page.cs</DependentUpon></Compile>
+    <Compile Include="Registration_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Registration_Page.Designer.cs"><DependentUpon>Registration_Page.cs</DependentUpon></Compile>
+    <Compile Include="ResetPassword_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="ResetPassword_Page.Designer.cs"><DependentUpon>ResetPassword_Page.cs</DependentUpon></Compile>
+    <Compile Include="Student_Menu.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Student_Menu.Designer.cs"><DependentUpon>Student_Menu.cs</DependentUpon></Compile>
+    <Compile Include="Search_Books_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Search_Books_Page.Designer.cs"><DependentUpon>Search_Books_Page.cs</DependentUpon></Compile>
+    <Compile Include="Borrow_Book_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Borrow_Book_Page.Designer.cs"><DependentUpon>Borrow_Book_Page.cs</DependentUpon></Compile>
+    <Compile Include="My_Loans_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="My_Loans_Page.Designer.cs"><DependentUpon>My_Loans_Page.cs</DependentUpon></Compile>
+    <Compile Include="History_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="History_Page.Designer.cs"><DependentUpon>History_Page.cs</DependentUpon></Compile>
+    <Compile Include="Pay_Fine_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Pay_Fine_Page.Designer.cs"><DependentUpon>Pay_Fine_Page.cs</DependentUpon></Compile>
+    <Compile Include="Resource_Booking_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Resource_Booking_Page.Designer.cs"><DependentUpon>Resource_Booking_Page.cs</DependentUpon></Compile>
+    <Compile Include="Membership_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Membership_Page.Designer.cs"><DependentUpon>Membership_Page.cs</DependentUpon></Compile>
+    <Compile Include="Notifications_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Notifications_Page.Designer.cs"><DependentUpon>Notifications_Page.cs</DependentUpon></Compile>
+    <Compile Include="Librarian_Menu.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Librarian_Menu.Designer.cs"><DependentUpon>Librarian_Menu.cs</DependentUpon></Compile>
+    <Compile Include="Return_Book_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Return_Book_Page.Designer.cs"><DependentUpon>Return_Book_Page.cs</DependentUpon></Compile>
+    <Compile Include="Manage_Books_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Manage_Books_Page.Designer.cs"><DependentUpon>Manage_Books_Page.cs</DependentUpon></Compile>
+    <Compile Include="Member_Management_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Member_Management_Page.Designer.cs"><DependentUpon>Member_Management_Page.cs</DependentUpon></Compile>
+    <Compile Include="Owner_Menu.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Owner_Menu.Designer.cs"><DependentUpon>Owner_Menu.cs</DependentUpon></Compile>
+    <Compile Include="Reports_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Reports_Page.Designer.cs"><DependentUpon>Reports_Page.cs</DependentUpon></Compile>
+    <Compile Include="Policy_Page.cs"><SubType>Form</SubType></Compile>
+    <Compile Include="Policy_Page.Designer.cs"><DependentUpon>Policy_Page.cs</DependentUpon></Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="LogIn_Page.resx"><DependentUpon>LogIn_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Registration_Page.resx"><DependentUpon>Registration_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="ResetPassword_Page.resx"><DependentUpon>ResetPassword_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Student_Menu.resx"><DependentUpon>Student_Menu.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Search_Books_Page.resx"><DependentUpon>Search_Books_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Borrow_Book_Page.resx"><DependentUpon>Borrow_Book_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="My_Loans_Page.resx"><DependentUpon>My_Loans_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="History_Page.resx"><DependentUpon>History_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Pay_Fine_Page.resx"><DependentUpon>Pay_Fine_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Resource_Booking_Page.resx"><DependentUpon>Resource_Booking_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Membership_Page.resx"><DependentUpon>Membership_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Notifications_Page.resx"><DependentUpon>Notifications_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Librarian_Menu.resx"><DependentUpon>Librarian_Menu.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Return_Book_Page.resx"><DependentUpon>Return_Book_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Manage_Books_Page.resx"><DependentUpon>Manage_Books_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Member_Management_Page.resx"><DependentUpon>Member_Management_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Owner_Menu.resx"><DependentUpon>Owner_Menu.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Reports_Page.resx"><DependentUpon>Reports_Page.cs</DependentUpon></EmbeddedResource>
+    <EmbeddedResource Include="Policy_Page.resx"><DependentUpon>Policy_Page.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
